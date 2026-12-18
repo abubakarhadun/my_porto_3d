@@ -432,6 +432,7 @@ section[id], [id^="w-"] { scroll-margin-top: 92px; }
 .ts-sampler > .work > :nth-last-child(3) { --ts-slot: translate(15cqi, -7%) rotate(9deg) scale(0.83); }
 .ts-sampler > .work > :nth-last-child(4) { --ts-slot: translate(-24cqi, -10%) rotate(-20deg) scale(0.63); }
 .ts-sampler > .work > :nth-last-child(5) { --ts-slot: translate(24cqi, -10%) rotate(19deg) scale(0.63); }
+.ts-sampler > .work > :nth-last-child(6) { --ts-slot: translate(33cqi, -11%) rotate(27deg) scale(0.5); }
 .ts-sampler > .work :is(img, svg) {
   inline-size: auto;
   block-size: auto;
@@ -439,6 +440,12 @@ section[id], [id^="w-"] { scroll-margin-top: 92px; }
   margin-inline: auto;
 }
 .ts-sampler > .work img {
+  inline-size: 69%;
+  max-inline-size: 69%;
+  block-size: auto;
+  max-block-size: none;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
   padding: 0.42rem;
   background: var(--white);
   border-radius: 18px;
@@ -543,8 +550,9 @@ section[id], [id^="w-"] { scroll-margin-top: 92px; }
   .ts-sampler > .other { flex-direction: row; flex-wrap: wrap; justify-content: center; }
   .ts-sampler > .action { justify-items: start; text-align: start; align-self: start; }
   .hero__now { max-inline-size: none; }
-  .ts-sampler > .work :is(img, svg) { max-block-size: min(42svh, 68vw); }
+  .ts-sampler > .work :is(img, svg) { max-block-size: none; }
   .ts-sampler > .work > * { max-inline-size: 78%; }
+  .ts-sampler > .work img { inline-size: 78%; max-inline-size: 78%; }
 }
 
 /* --------------------------------------------------------------------------

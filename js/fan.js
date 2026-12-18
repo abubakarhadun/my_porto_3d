@@ -22,7 +22,7 @@
         cards = prints;
         buttons = keys;
         slots = null;
-        if (cards.length < 2 || cards.length > 5 || buttons.length !== cards.length) return;
+        if (cards.length < 2 || cards.length > 6 || buttons.length !== cards.length) return;
         slots = cards.map(p => css(p).getPropertyValue('--ts-slot').trim() || 'none');
         index = buttons.findIndex(b => b.ariaPressed === 'true');
         if (index < 0) index = cards.length - 1;

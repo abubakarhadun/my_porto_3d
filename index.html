@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abubakar Hadun — 3D Generalist, Malang</title>
-<meta name="description" content="Portofolio 3D Abubakar Hadun: model, UV, tekstur, rig, animasi, dan render untuk proyek klien, arsitektur, fashion, dan dunia 3D. 60 karya dalam 8 kategori.">
+<meta name="description" content="Portofolio 3D dan game dev Abubakar Hadun: game design, aset 3D, model, UV, tekstur, rig, animasi, dan render untuk proyek klien, dunia game, arsitektur, dan fashion. 60 karya dalam 8 kategori.">
 <meta name="theme-color" content="#fbfaf6">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Abubakar Hadun — 3D Generalist">
-<meta property="og:description" content="Model, UV, tekstur, rig, animasi, dan render 3D. Proyek klien, dunia 3D, karakter, fashion, aset, arsitektur, dan catur.">
+<meta property="og:description" content="3D dan game dev: game design, aset 3D, model, UV, tekstur, rig, animasi, dan render. Proyek klien, dunia game, karakter, fashion, aset, arsitektur, dan catur.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23ffc928'/%3E%3Cpath d='M8 2.4l4.8 2.7v5.8L8 13.6l-4.8-2.7V5.1z' fill='%23151515'/%3E%3Cpath d='M8 2.4v11.2M3.2 5.1L8 7.8l4.8-2.7' stroke='%23ffc928' stroke-width='1' fill='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/font.css">
 <link rel="stylesheet" href="css/menu.css">
@@ -51,22 +51,24 @@
 
     <h1 class="title" id="hero-title">3D yang siap dipakai.</h1>
 
-    <p class="context"><strong>Abubakar Hadun</strong>, 3D generalist di Malang. Model, UV, tekstur, rig, animasi, dan render untuk produk, arsitektur, fashion, dan dunia 3D.</p>
+    <p class="context"><strong>Abubakar Hadun</strong>, 3D generalist dan game dev di Malang. Model, UV, tekstur, rig, animasi, render, dan aset 3D untuk proyek klien, dunia game, arsitektur, dan fashion.</p>
 
     <taste-fan class="work" aria-label="Pilihan karya 3D">
-      <img src="assets/img/turbin-uv/1.webp" width="1280" height="720" alt="Render turbin spiral biru di saluran air sawah" decoding="async">
-      <img src="assets/img/incenerator-kkn/2.webp" width="1280" height="720" alt="Render isometrik incinerator di atas gambar kerja" loading="lazy" decoding="async">
-      <img src="assets/img/kapal-tintin/1.webp" width="1280" height="720" alt="Kapal layar di laut bergaya komik dengan awan tebal" loading="lazy" decoding="async">
-      <img src="assets/img/umm-recreate-3d/3.webp" width="1280" height="720" alt="Gerbang kampus dengan dua mobil off-road saat senja" loading="lazy" decoding="async">
-      <img src="assets/img/robot-tv-3d/1.webp" width="1280" height="720" alt="Robot TV perak dengan layar wajah pixel dan sepatu kets biru" decoding="async">
+      <img src="assets/img/candy-car-race/front-cam.webp" width="1280" height="855" alt="Truk di lintasan balap permen" decoding="async">
+      <img src="assets/img/hello-world-game/sungai-kapal-jembatan.webp" width="1600" height="1098" alt="Kapal kayu di sungai di antara pulau hijau" loading="lazy" decoding="async">
+      <img src="assets/img/robot-tv-3d/1.webp" width="1280" height="720" alt="Robot TV perak dengan layar wajah pixel dan sepatu kets biru" loading="lazy" decoding="async">
+      <img src="assets/img/turbin-uv/1.webp" width="1280" height="720" alt="Turbin spiral biru di saluran air sawah" loading="lazy" decoding="async">
+      <img src="assets/img/pixel-mobil/1.webp" width="1280" height="720" alt="Truk piksel warna-warni di jalan kota neon" loading="lazy" decoding="async">
+      <img src="assets/img/fashion-clo/2.webp" width="1280" height="1280" alt="Setelan abu-abu dengan garis putih" loading="lazy" decoding="async" style="object-position: 50% 0%">
     </taste-fan>
 
     <div class="other" role="group" aria-label="Pilih karya yang ditampilkan">
+      <button type="button" data-id="lintasan-permen" aria-pressed="true">Lintasan permen</button>
+      <button type="button" data-id="sungai-kapal">Sungai kapal</button>
+      <button type="button" data-id="robot-tv">Robot TV</button>
       <button type="button" data-id="turbin-saluran">Turbin air</button>
-      <button type="button" data-id="incinerator-isometrik">Incinerator</button>
-      <button type="button" data-id="kapal-laut">Kapal di laut</button>
-      <button type="button" data-id="gerbang-kampus">Gerbang kampus</button>
-      <button type="button" data-id="robot-tv" aria-pressed="true">Robot TV</button>
+      <button type="button" data-id="mobil-piksel">Mobil piksel</button>
+      <button type="button" data-id="setelan-abu">Setelan abu-abu</button>
     </div>
 
     <div class="action">
@@ -88,7 +90,7 @@
           <div class="profile__info">
             <div class="profile__user">
               <h2 class="profile__handle" id="profil-title">abubakarhdn</h2>
-              <span class="pill">3D Generalist</span>
+              <span class="pill">3D Generalist / Game Dev</span>
               <span class="pill pill--soft">Malang, Indonesia</span>
             </div>
             <dl class="stats">
@@ -97,7 +99,7 @@
               <div><dt>proyek klien</dt><dd>2</dd></div>
               <div><dt>tools</dt><dd>6</dd></div>
             </dl>
-            <p class="bio"><strong>Abubakar Hadun.</strong> Mahasiswa Informatika di Universitas Muhammadiyah Malang. Fokus ke 3D: model, UV, tekstur, rig, animasi, dan render — dari proyek klien sampai dunia 3D, fashion, dan arsitektur.</p>
+            <p class="bio"><strong>Abubakar Hadun.</strong> Mahasiswa Informatika di Universitas Muhammadiyah Malang. Fokus di 3D dan game dev: game design, aset 3D, model, UV, tekstur, rig, animasi, dan render — dari proyek klien sampai dunia game, arsitektur, dan fashion.</p>
             <div class="profile__actions">
               <a class="btn btn--wa" href="https://wa.me/6283853462238?text=Halo%20Abubakar%2C%20saya%20mau%20diskusi%20proyek%203D." rel="noopener">WhatsApp</a>
               <a class="btn btn--ghost" href="https://instagram.com/abubakarhdn" rel="noopener">Instagram</a>
@@ -337,46 +339,7 @@
   </section>
 
   <!-- =====================================================================
-       5. KUBUS 3D INTERAKTIF
-       ===================================================================== -->
-  <section id="kubus" class="section tint-sky" aria-labelledby="kubus-title">
-    <div class="wrap cube-layout">
-      <div class="cube-copy">
-        <h2 id="kubus-title">Putar kubusnya.</h2>
-        <p class="lede">Tarik ke segala arah untuk memutar kubus. Setiap sisi berisi karya berbeda; klik satu sisi untuk membuka detailnya.</p>
-        <p class="cube-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M12 3l-2.6 2.6M12 3l2.6 2.6M12 21l-2.6-2.6M12 21l2.6-2.6M3 12l2.6-2.6M3 12l2.6 2.6M21 12l-2.6-2.6M21 12l-2.6 2.6"/></svg>Tarik dengan mouse atau jari · panah keyboard juga bisa</p>
-        <div class="cube-keys">
-          <button type="button" class="btn btn--ghost btn--sm" data-cube-turn="-35">Putar ke kiri</button>
-          <button type="button" class="btn btn--ghost btn--sm" data-cube-turn="35">Putar ke kanan</button>
-        </div>
-      </div>
-      <div class="cube-stage" tabindex="0" role="group" aria-label="Kubus 3D interaktif. Tarik untuk memutar, gunakan panah keyboard, atau buka salah satu sisi untuk melihat detail karya.">
-        <div class="cube">
-          <button type="button" class="cube__face cube__face--front" data-work="robot-tv" data-title="Robot TV" data-desc="Karakter rig dengan 137 animasi, layar wajah pixel, dan badan metal." data-group="Karakter &amp; kendaraan" data-project="Karakter &amp; kendaraan" data-type="image" data-src="assets/img/robot-tv-3d/1.webp" data-alt="Robot TV berwarna perak dengan layar wajah pixel dan sepatu kets biru" data-tags="Karakter, rigging, animasi, Blender" aria-label="Buka detail: Robot TV">
-            <img src="assets/img/robot-tv-3d/1.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Robot TV</span>
-          </button>
-          <button type="button" class="cube__face cube__face--right" data-work="turbin-saluran" data-title="Turbin di saluran" data-desc="Turbin spiral biru yang mengalirkan air sawah, bagian dari proyek Turbin Air dan Lampu UV." data-group="Proyek klien" data-project="Turbin Air dan Lampu UV" data-type="image" data-src="assets/img/turbin-uv/1.webp" data-alt="Turbin spiral biru di saluran air sawah" data-tags="Proyek klien, simulasi air, Blender" aria-label="Buka detail: Turbin di saluran">
-            <img src="assets/img/turbin-uv/1.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Turbin air</span>
-          </button>
-          <button type="button" class="cube__face cube__face--back" data-work="incinerator-isometrik" data-title="Render isometrik incinerator" data-desc="Model 3D isometrik di atas gambar kerja, dipakai untuk presentasi desain sebelum blueprint dibuat." data-group="Proyek klien" data-project="Incinerator" data-type="image" data-src="assets/img/incenerator-kkn/2.webp" data-alt="Render isometrik incinerator di atas gambar teknik" data-tags="Proyek klien, blueprint, 3D print, desain konstruksi" aria-label="Buka detail: Render isometrik incinerator">
-            <img src="assets/img/incenerator-kkn/2.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Incinerator</span>
-          </button>
-          <button type="button" class="cube__face cube__face--left" data-work="gerbang-kampus" data-title="Gerbang kampus" data-desc="Gerbang beratap tumpang dengan langit senja dan dua mobil off-road, dibangun ulang dari foto." data-group="Arsitektur" data-project="Arsitektur" data-type="image" data-src="assets/img/umm-recreate-3d/3.webp" data-alt="Gerbang kampus dengan dua mobil off-road di jalan depannya" data-tags="Arsitektur, Blender, render, studi bangunan" aria-label="Buka detail: Gerbang kampus">
-            <img src="assets/img/umm-recreate-3d/3.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Gerbang kampus</span>
-          </button>
-          <button type="button" class="cube__face cube__face--top" data-work="kapal-laut" data-title="Kapal di laut" data-desc="Studi gaya komik: kapal layar, ombak, dan awan tebal." data-group="Gaya render" data-project="Studi render" data-type="image" data-src="assets/img/kapal-tintin/1.webp" data-alt="Kapal layar di laut bergelombang dengan awan tebal bergaya komik" data-tags="Gaya render, komik, material, cahaya" aria-label="Buka detail: Kapal di laut">
-            <img src="assets/img/kapal-tintin/1.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Kapal di laut</span>
-          </button>
-          <button type="button" class="cube__face cube__face--bottom" data-work="meja-kursi-kaca" data-title="Meja dan kursi kaca" data-desc="Meja catur toska diapit kursi kaca merah dan biru." data-group="Catur 3D" data-project="Catur 3D" data-type="image" data-src="assets/img/chess-game-3d-openworld/catur3sorotmeja.webp" data-alt="Meja catur toska diapit dua kursi kaca merah dan biru" data-tags="Catur 3D, kaca, material, pencahayaan" aria-label="Buka detail: Meja dan kursi kaca">
-            <img src="assets/img/chess-game-3d-openworld/catur3sorotmeja.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Catur kaca</span>
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       6. DUNIA 3D
+       5. DUNIA 3D
        ===================================================================== -->
   <section id="dunia" class="section tint-mint" aria-labelledby="dunia-title">
     <div class="wrap">
@@ -441,7 +404,7 @@
   </section>
 
   <!-- =====================================================================
-       7. KARAKTER & KENDARAAN
+       6. KARAKTER & KENDARAAN
        ===================================================================== -->
   <section id="karakter" class="section tint-peach" aria-labelledby="karakter-title">
     <div class="wrap">
@@ -484,7 +447,7 @@
   </section>
 
   <!-- =====================================================================
-       8. GAYA RENDER — picker
+       7. GAYA RENDER — picker
        ===================================================================== -->
   <section id="render" class="section tint-stone" aria-labelledby="render-title">
     <div class="wrap">
@@ -531,7 +494,7 @@
   </section>
 
   <!-- =====================================================================
-       9. FASHION & POLA
+       8. FASHION & POLA
        ===================================================================== -->
   <section id="fashion" class="section tint-rose" aria-labelledby="fashion-title">
     <div class="wrap">
@@ -566,7 +529,7 @@
   </section>
 
   <!-- =====================================================================
-       10. ASET GAME — filterable
+       9. ASET GAME — filterable
        ===================================================================== -->
   <section id="aset" class="section tint-white" aria-labelledby="aset-title">
     <div class="wrap">
@@ -689,7 +652,7 @@
   </section>
 
   <!-- =====================================================================
-       11. ARSITEKTUR — foto vs model 3D
+       10. ARSITEKTUR — foto vs model 3D
        ===================================================================== -->
   <section id="arsitektur" class="section tint-blueprint" aria-labelledby="arsitektur-title">
     <div class="wrap">
@@ -726,7 +689,7 @@
   </section>
 
   <!-- =====================================================================
-       12. CATUR 3D
+       11. CATUR 3D
        ===================================================================== -->
   <section id="catur" class="section tint-aqua" aria-labelledby="catur-title">
     <div class="wrap">
@@ -753,6 +716,45 @@
       <div class="chess-foot">
         <p>Logika papan caturnya ada di halaman Code.</p>
         <a class="btn btn--ghost" href="code.html#catur">Lihat logika papan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       12. KUBUS 3D INTERAKTIF
+       ===================================================================== -->
+  <section id="kubus" class="section tint-sky" aria-labelledby="kubus-title">
+    <div class="wrap cube-layout">
+      <div class="cube-copy">
+        <h2 id="kubus-title">Putar kubusnya.</h2>
+        <p class="lede">Tarik ke segala arah untuk memutar kubus. Setiap sisi berisi karya berbeda; klik satu sisi untuk membuka detailnya.</p>
+        <p class="cube-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M12 3l-2.6 2.6M12 3l2.6 2.6M12 21l-2.6-2.6M12 21l2.6-2.6M3 12l2.6-2.6M3 12l2.6 2.6M21 12l-2.6-2.6M21 12l-2.6 2.6"/></svg>Tarik dengan mouse atau jari · panah keyboard juga bisa</p>
+        <div class="cube-keys">
+          <button type="button" class="btn btn--ghost btn--sm" data-cube-turn="-35">Putar ke kiri</button>
+          <button type="button" class="btn btn--ghost btn--sm" data-cube-turn="35">Putar ke kanan</button>
+        </div>
+      </div>
+      <div class="cube-stage" tabindex="0" role="group" aria-label="Kubus 3D interaktif. Tarik untuk memutar, gunakan panah keyboard, atau buka salah satu sisi untuk melihat detail karya.">
+        <div class="cube">
+          <button type="button" class="cube__face cube__face--front" data-work="robot-tv" data-title="Robot TV" data-desc="Karakter rig dengan 137 animasi, layar wajah pixel, dan badan metal." data-group="Karakter &amp; kendaraan" data-project="Karakter &amp; kendaraan" data-type="image" data-src="assets/img/robot-tv-3d/1.webp" data-alt="Robot TV berwarna perak dengan layar wajah pixel dan sepatu kets biru" data-tags="Karakter, rigging, animasi, Blender" aria-label="Buka detail: Robot TV">
+            <img src="assets/img/robot-tv-3d/1.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Robot TV</span>
+          </button>
+          <button type="button" class="cube__face cube__face--right" data-work="turbin-saluran" data-title="Turbin di saluran" data-desc="Turbin spiral biru yang mengalirkan air sawah, bagian dari proyek Turbin Air dan Lampu UV." data-group="Proyek klien" data-project="Turbin Air dan Lampu UV" data-type="image" data-src="assets/img/turbin-uv/1.webp" data-alt="Turbin spiral biru di saluran air sawah" data-tags="Proyek klien, simulasi air, Blender" aria-label="Buka detail: Turbin di saluran">
+            <img src="assets/img/turbin-uv/1.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Turbin air</span>
+          </button>
+          <button type="button" class="cube__face cube__face--back" data-work="incinerator-isometrik" data-title="Render isometrik incinerator" data-desc="Model 3D isometrik di atas gambar kerja, dipakai untuk presentasi desain sebelum blueprint dibuat." data-group="Proyek klien" data-project="Incinerator" data-type="image" data-src="assets/img/incenerator-kkn/2.webp" data-alt="Render isometrik incinerator di atas gambar teknik" data-tags="Proyek klien, blueprint, 3D print, desain konstruksi" aria-label="Buka detail: Render isometrik incinerator">
+            <img src="assets/img/incenerator-kkn/2.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Incinerator</span>
+          </button>
+          <button type="button" class="cube__face cube__face--left" data-work="gerbang-kampus" data-title="Gerbang kampus" data-desc="Gerbang beratap tumpang dengan langit senja dan dua mobil off-road, dibangun ulang dari foto." data-group="Arsitektur" data-project="Arsitektur" data-type="image" data-src="assets/img/umm-recreate-3d/3.webp" data-alt="Gerbang kampus dengan dua mobil off-road di jalan depannya" data-tags="Arsitektur, Blender, render, studi bangunan" aria-label="Buka detail: Gerbang kampus">
+            <img src="assets/img/umm-recreate-3d/3.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Gerbang kampus</span>
+          </button>
+          <button type="button" class="cube__face cube__face--top" data-work="kapal-laut" data-title="Kapal di laut" data-desc="Studi gaya komik: kapal layar, ombak, dan awan tebal." data-group="Gaya render" data-project="Studi render" data-type="image" data-src="assets/img/kapal-tintin/1.webp" data-alt="Kapal layar di laut bergelombang dengan awan tebal bergaya komik" data-tags="Gaya render, komik, material, cahaya" aria-label="Buka detail: Kapal di laut">
+            <img src="assets/img/kapal-tintin/1.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Kapal di laut</span>
+          </button>
+          <button type="button" class="cube__face cube__face--bottom" data-work="meja-kursi-kaca" data-title="Meja dan kursi kaca" data-desc="Meja catur toska diapit kursi kaca merah dan biru." data-group="Catur 3D" data-project="Catur 3D" data-type="image" data-src="assets/img/chess-game-3d-openworld/catur3sorotmeja.webp" data-alt="Meja catur toska diapit dua kursi kaca merah dan biru" data-tags="Catur 3D, kaca, material, pencahayaan" aria-label="Buka detail: Meja dan kursi kaca">
+            <img src="assets/img/chess-game-3d-openworld/catur3sorotmeja.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"><span>Catur kaca</span>
+          </button>
+        </div>
       </div>
     </div>
   </section>
