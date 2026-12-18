@@ -630,6 +630,14 @@ section[id], [id^="w-"] { scroll-margin-top: 92px; }
 .media-btn--round { border-radius: var(--r-md); }
 .media-btn--round:focus-visible { outline-offset: 4px; }
 .media-btn--tall { aspect-ratio: 4 / 5; }
+.media-btn--collage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 4px;
+  background: var(--white);
+}
+.media-btn--collage img { min-width: 0; min-height: 0; }
 
 .play {
   position: absolute;
