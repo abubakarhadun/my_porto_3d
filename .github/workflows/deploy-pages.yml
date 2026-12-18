@@ -30,7 +30,7 @@ jobs:
       - name: Stage static site
         run: |
           mkdir -p _site
-          cp -r index.html 3d.html gamedev.html code.html .nojekyll css js assets _site/
+          cp -r index.html 3d.html gamedev.html code.html .nojekyll css js assets promo _site/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
