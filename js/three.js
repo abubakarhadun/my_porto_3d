@@ -450,12 +450,9 @@
     }
     const copy = e.target instanceof Element ? e.target.closest('[data-copy]') : null;
     if (copy) {
-      const original = copy.dataset.label || copy.textContent.trim();
-      copy.dataset.label = original;
+      if (!copy.dataset.label) copy.dataset.label = copy.textContent.trim();
       const done = (ok) => {
         copy.textContent = ok ? (copy.dataset.done || 'Tersalin') : 'Gagal menyalin';
-        clearTimeout(copy._t);
-        copy._t = setTimeout(() => { copy.textContent = original; }, 1800);
       };
       if (navigator.clipboard?.writeText) {
         navigator.clipboard.writeText(copy.dataset.copy).then(() => done(true), () => done(false));
@@ -470,17 +467,9 @@
   };
   $$('.share[data-share]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const original = btn.dataset.label || btn.textContent.trim();
-      btn.dataset.label = original;
       const done = (ok) => {
         const label = $('span', btn);
-        const text = ok ? 'Tersalin' : 'Gagal menyalin';
-        if (label) {
-          const prev = label.textContent;
-          label.textContent = text;
-          clearTimeout(btn._t);
-          btn._t = setTimeout(() => { label.textContent = prev; }, 1800);
-        }
+        if (label) label.textContent = ok ? 'Tersalin' : 'Gagal menyalin';
       };
       const url = shareUrl(btn.dataset.share);
       if (navigator.clipboard?.writeText) {
