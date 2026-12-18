@@ -8,11 +8,25 @@
       const root = this.parentElement, reduce = matchMedia('(prefers-reduced-motion: reduce)');
       const abort = new AbortController(), options = {signal:abort.signal};
       const flight = new Map(), css = el => getComputedStyle(el);
-      let cards, buttons, slots, index;
+      let cards, buttons, slots, index, pointer = null, swiped = false, skipClick = false;
       function settle() {
         for (const a of flight.values()) a.cancel();
         flight.clear();
       }
+      const readSlots = () => {
+        const next = cards.map(p => css(p).getPropertyValue('--ts-slot').trim() || 'none');
+        next[cards.length - 1] = next[index];
+        next[index] = 'none';
+        return next;
+      };
+      const paint = () => {
+        cards.forEach((card,i) => {
+          const front = i === index;
+          card.style.setProperty('--ts-at',slots[i]);
+          card.style.zIndex = front ? 1 : 0;
+          buttons[i].ariaPressed = String(front);
+        });
+      };
       const sync = () => {
         const prints = [...this.children];
         const keys = [...root.querySelectorAll(':scope > .other button')];
@@ -23,17 +37,10 @@
         buttons = keys;
         slots = null;
         if (cards.length < 2 || cards.length > 6 || buttons.length !== cards.length) return;
-        slots = cards.map(p => css(p).getPropertyValue('--ts-slot').trim() || 'none');
         index = buttons.findIndex(b => b.ariaPressed === 'true');
         if (index < 0) index = cards.length - 1;
-        slots[cards.length - 1] = slots[index];
-        slots[index] = 'none';
-        cards.forEach((card,i) => {
-          card.style.setProperty('--ts-at',slots[i]);
-          card.style.zIndex = i === index ? 1 : 0;
-          card.style.cursor = i === index ? '' : 'pointer';
-          buttons[i].ariaPressed = String(i === index);
-        });
+        slots = readSlots();
+        paint();
       };
       this.choose = (next, immediate = false) => {
         if (!slots || !Number.isInteger(next) || !buttons[next] || buttons[next].matches(':disabled,[aria-disabled=true]') || next === index) return;
@@ -54,7 +61,6 @@
           const card = cards[i], front = i === next;
           card.style.setProperty('--ts-at',slots[i]);
           card.style.zIndex = front ? 1 : 0;
-          card.style.cursor = front ? '' : 'pointer';
           buttons[i].ariaPressed = String(front);
         }
         if (animate) {
@@ -85,18 +91,70 @@
         }
         this.dispatchEvent(new CustomEvent('fanchange',{bubbles:true,detail:{index}}));
       };
+      const step = (from, direction) => {
+        if (!slots) return;
+        this.choose((from + direction + cards.length) % cards.length);
+      };
       root.addEventListener('click',e => {
+        if (skipClick) { skipClick = false; return; }
         const button = buttons.findIndex(b => b.contains(e.target));
         if (button >= 0) this.choose(button,e.isTrusted && !e.detail);
         else if (slots) {
           const i = cards.findIndex(c => c.contains(e.target));
-          if (i >= 0 && i !== index) buttons[i].click();
+          if (i < 0) return;
+          if (i !== index) buttons[i].click();
+          else step(index,1);
         }
       },options);
+      root.addEventListener('keydown',e => {
+        if (!slots || e.altKey || e.ctrlKey || e.metaKey) return;
+        const i = buttons.indexOf(e.target);
+        if (i < 0) return;
+        const next = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? (i + 1) % cards.length
+          : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? (i - 1 + cards.length) % cards.length
+          : e.key === 'Home' ? 0 : e.key === 'End' ? cards.length - 1 : -1;
+        if (next < 0) return;
+        e.preventDefault();
+        buttons[next].focus();
+        this.choose(next);
+      },options);
+      this.addEventListener('pointerdown',e => {
+        if (!slots || (e.pointerType === 'mouse' && e.button !== 0)) return;
+        pointer = {id:e.pointerId,x:e.clientX,y:e.clientY};
+        swiped = false;
+        skipClick = false;
+      },options);
+      this.addEventListener('pointermove',e => {
+        if (!pointer || e.pointerId !== pointer.id || !slots) return;
+        const dx = e.clientX - pointer.x, dy = e.clientY - pointer.y;
+        if (swiped || Math.abs(dx) < 36 || Math.abs(dx) < Math.abs(dy) * 1.25) return;
+        swiped = true;
+        skipClick = true;
+        step(index,dx < 0 ? 1 : -1);
+      },options);
+      this.addEventListener('pointerup',e => {
+        if (!pointer || e.pointerId !== pointer.id) return;
+        const wasSwipe = swiped;
+        pointer = null;
+        if (wasSwipe) setTimeout(() => { skipClick = false; },0);
+      },options);
+      this.addEventListener('pointercancel',e => {
+        if (!pointer || e.pointerId !== pointer.id) return;
+        pointer = null;
+        skipClick = false;
+      },options);
+      this.addEventListener('dragstart',e => e.preventDefault(),options);
       reduce.addEventListener('change',settle,options);
       const observer = new MutationObserver(sync);
       observer.observe(root,{childList:true,subtree:true});
-      const size = new ResizeObserver(settle);
+      const size = new ResizeObserver(() => {
+        if (!slots) return;
+        const fresh = readSlots();
+        if (fresh.every((value,i) => value === slots[i])) return;
+        settle();
+        slots = fresh;
+        paint();
+      });
       size.observe(this);
       this.release = () => { settle(); observer.disconnect(); size.disconnect(); abort.abort(); };
       sync();

@@ -381,6 +381,7 @@ section[id], [id^="w-"] { scroll-margin-top: 92px; }
   place-items: center;
   padding-block: 2.5vw;
   perspective: 1200px;
+  touch-action: pan-y;
 }
 .ts-sampler > .other {
   grid-area: other;
@@ -426,7 +427,9 @@ section[id], [id^="w-"] { scroll-margin-top: 92px; }
   max-inline-size: 69%;
   z-index: 0;
   transform: var(--ts-at, var(--ts-slot, none));
-  cursor: default;
+  cursor: pointer;
+  -webkit-user-drag: none;
+  user-select: none;
 }
 .ts-sampler > .work > :nth-last-child(2) { --ts-slot: translate(-15cqi, -7%) rotate(-10deg) scale(0.83); }
 .ts-sampler > .work > :nth-last-child(3) { --ts-slot: translate(15cqi, -7%) rotate(9deg) scale(0.83); }
@@ -553,6 +556,11 @@ section[id], [id^="w-"] { scroll-margin-top: 92px; }
   .ts-sampler > .work :is(img, svg) { max-block-size: none; }
   .ts-sampler > .work > * { max-inline-size: 78%; }
   .ts-sampler > .work img { inline-size: 78%; max-inline-size: 78%; }
+  .ts-sampler > .work > :nth-last-child(2) { --ts-slot: translate(-17cqi, -8%) rotate(-10deg) scale(0.85); }
+  .ts-sampler > .work > :nth-last-child(3) { --ts-slot: translate(17cqi, -8%) rotate(9deg) scale(0.85); }
+  .ts-sampler > .work > :nth-last-child(4) { --ts-slot: translate(-25cqi, -10%) rotate(-20deg) scale(0.65); }
+  .ts-sampler > .work > :nth-last-child(5) { --ts-slot: translate(25cqi, -10%) rotate(19deg) scale(0.65); }
+  .ts-sampler > .other button { min-block-size: 2.5rem; display: inline-flex; align-items: center; justify-content: center; }
 }
 
 /* --------------------------------------------------------------------------
