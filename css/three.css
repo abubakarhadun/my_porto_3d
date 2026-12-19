@@ -8,6 +8,7 @@
    1. Tokens
    -------------------------------------------------------------------------- */
 :root {
+  color-scheme: only light;
   --ink: #151515;
   --ink-2: #4b4b46;
   --paper: #fbfaf6;
@@ -373,6 +374,29 @@ section[id], [id^="w-"] { scroll-margin-top: 92px; }
   overflow-wrap: anywhere;
 }
 .ts-sampler > .context strong { color: var(--ink); font-weight: 600; }
+
+.ts-sampler > .context--points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  gap: 0.5rem 2.1rem;
+  max-inline-size: none;
+  padding: 0;
+  list-style: none;
+  font-size: clamp(1.02rem, 0.94rem + 0.32vw, 1.16rem);
+  line-height: 1.35;
+  color: var(--ink);
+  font-weight: 560;
+}
+.ts-sampler > .context--points li { display: flex; align-items: center; gap: 0.62rem; }
+.ts-sampler > .context--points li::before {
+  content: "";
+  flex: none;
+  inline-size: 0.6em;
+  block-size: 0.6em;
+  border-radius: 2px;
+  background: var(--blue);
+  transform: rotate(45deg);
+}
 .ts-sampler > .work {
   grid-area: work;
   display: grid;
@@ -549,6 +573,7 @@ section[id], [id^="w-"] { scroll-margin-top: 92px; }
   }
   .ts-sampler > .menu { justify-self: stretch; justify-content: space-between; text-align: start; }
   .ts-sampler > .title { font-size: clamp(2.45rem, 13.2vw, 5.6rem); max-inline-size: 11ch; }
+  .ts-sampler > .context--points { grid-template-columns: minmax(0, 1fr); gap: 0.42rem; }
   .ts-sampler > .work { padding-block: 7vw 5vw; }
   .ts-sampler > .other { flex-direction: row; flex-wrap: wrap; justify-content: center; }
   .ts-sampler > .action { justify-items: start; text-align: start; align-self: start; }

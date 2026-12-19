@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arsip Karya 3D — Abubakar Hadun</title>
+<meta name="description" content="Arsip 60 karya 3D Abubakar Hadun: proyek klien, dunia 3D, karakter, gaya render, fashion CLO3D, aset game, arsitektur, dan catur 3D.">
+<meta name="theme-color" content="#fbfaf6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arsip Karya 3D — Abubakar Hadun">
+<meta property="og:description" content="60 karya 3D dalam 8 kategori. Saring, buka detail, dan lihat prosesnya.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23ffc928'/%3E%3Cpath d='M8 2.4l4.8 2.7v5.8L8 13.6l-4.8-2.7V5.1z' fill='%23151515'/%3E%3Cpath d='M8 2.4v11.2M3.2 5.1L8 7.8l4.8-2.7' stroke='%23ffc928' stroke-width='1' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/font.css">
+<link rel="stylesheet" href="css/three.css">
+<script src="js/three.js" defer></script>
+</head>
+<body class="page-archive">
+<a class="skip" href="#main">Lewati ke konten utama</a>
+
+<header class="topbar topbar--static">
+  <a class="topbar__brand" href="index.html">Abubakar Hadun <small>3D Generalist</small></a>
+  <nav class="topbar__nav" aria-label="Navigasi">
+    <a href="index.html">Beranda</a>
+    <a href="index.html#profil">Profil</a>
+    <a href="3d.html" aria-current="page">Arsip 3D</a>
+    <a href="index.html#kontak">Kontak</a>
+  </nav>
+  <div class="topbar__cta">
+    <a class="btn btn--sm btn--wa" href="https://wa.me/6283853462238?text=Halo%20Abubakar%2C%20saya%20mau%20diskusi%20proyek%203D." rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main id="main">
+  <header class="archive-head">
+    <div class="archive-head__in">
+      <h1>Semua karya 3D.</h1>
+      <p>60 karya dalam 8 kategori: proyek klien, dunia 3D, karakter, gaya render, fashion, aset game, arsitektur, dan catur. Saring dengan tombol di bawah, lalu klik satu karya untuk membuka detailnya.</p>
+      <a class="btn btn--ghost" href="index.html">Kembali ke beranda</a>
+    </div>
+  </header>
+
+  <div class="archive-bar" data-archive-filters>
+    <div class="archive-bar__in" role="group" aria-label="Saring karya berdasarkan kategori">
+        <button type="button" class="filter" data-filter="semua" data-label="Semua" aria-pressed="true">Semua <span>60</span></button>
+        <button type="button" class="filter" data-filter="klien" data-label="Proyek klien" aria-pressed="false">Proyek klien <span>7</span></button>
+        <button type="button" class="filter" data-filter="dunia" data-label="Dunia 3D" aria-pressed="false">Dunia 3D <span>12</span></button>
+        <button type="button" class="filter" data-filter="karakter" data-label="Karakter" aria-pressed="false">Karakter <span>4</span></button>
+        <button type="button" class="filter" data-filter="render" data-label="Gaya render" aria-pressed="false">Gaya render <span>5</span></button>
+        <button type="button" class="filter" data-filter="fashion" data-label="Fashion" aria-pressed="false">Fashion <span>3</span></button>
+        <button type="button" class="filter" data-filter="aset" data-label="Aset game" aria-pressed="false">Aset game <span>24</span></button>
+        <button type="button" class="filter" data-filter="arsitektur" data-label="Arsitektur" aria-pressed="false">Arsitektur <span>3</span></button>
+        <button type="button" class="filter" data-filter="catur" data-label="Catur 3D" aria-pressed="false">Catur 3D <span>2</span></button>
+    </div>
+  </div>
+
+  <section class="archive-main" aria-label="Daftar karya 3D">
+    <div class="archive-main__in">
+      <div class="archive-status">
+        <p data-archive-status aria-live="polite">Menampilkan <b>60</b> dari 60 karya.</p>
+        <p>Klik karya untuk detail · gunakan tombol panah untuk melanjutkan</p>
+      </div>
+      <div class="archive-grid">
+      <button type="button" class="workcard" id="w-turbin-simulasi" data-filter="klien" data-work="turbin-simulasi" data-title="Simulasi aliran air dan turbin" data-desc="Simulasi aliran air, turbin spiral, dan kamera sinematik untuk video presentasi 24 detik." data-group="Proyek klien" data-project="Turbin Air dan Lampu UV" data-type="video" data-src="assets/vid/turbin-uv.mp4" data-poster="assets/vid/turbin-uv.webp" data-alt="Simulasi aliran air dan turbin — Turbin Air dan Lampu UV" data-tags="Proyek klien, simulasi air, render, Blender" aria-label="Buka detail: Simulasi aliran air dan turbin (video)">
+        <img src="assets/vid/turbin-uv.webp" width="960" height="540" alt="Simulasi aliran air dan turbin — Turbin Air dan Lampu UV" loading="lazy" decoding="async">
+        <span class="badge">Video</span>
+        <span class="workcard__meta"><b>Simulasi aliran air dan turbin</b><span>Proyek klien</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-turbin-saluran" data-filter="klien" data-work="turbin-saluran" data-title="Turbin di saluran" data-desc="Turbin spiral biru yang mengalirkan air sawah." data-group="Proyek klien" data-project="Turbin Air dan Lampu UV" data-type="image" data-src="assets/img/turbin-uv/1.webp" data-alt="Turbin spiral biru di saluran air sawah" data-tags="Proyek klien, simulasi air, render, Blender" aria-label="Buka detail: Turbin di saluran">
+        <img src="assets/img/turbin-uv/1.webp" width="1280" height="720" alt="Turbin spiral biru di saluran air sawah" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Turbin di saluran</b><span>Proyek klien</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-turbin-generator" data-filter="klien" data-work="turbin-generator" data-title="Generator" data-desc="Rumah turbin dan generator di tepi saluran." data-group="Proyek klien" data-project="Turbin Air dan Lampu UV" data-type="image" data-src="assets/img/turbin-uv/3.webp" data-alt="Generator dan rumah turbin di tepi saluran" data-tags="Proyek klien, simulasi air, render, Blender" aria-label="Buka detail: Generator">
+        <img src="assets/img/turbin-uv/3.webp" width="1280" height="720" alt="Generator dan rumah turbin di tepi saluran" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Generator</b><span>Proyek klien</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-incinerator-isometrik" data-filter="klien" data-work="incinerator-isometrik" data-title="Render isometrik" data-desc="Model 3D isometrik di atas gambar kerja, dipakai untuk presentasi desain sebelum blueprint dibuat." data-group="Proyek klien" data-project="Incinerator" data-type="image" data-src="assets/img/incenerator-kkn/2.webp" data-alt="Render isometrik incinerator di atas gambar teknik" data-tags="Proyek klien, blueprint, 3D print, desain konstruksi" aria-label="Buka detail: Render isometrik">
+        <img src="assets/img/incenerator-kkn/2.webp" width="1280" height="720" alt="Render isometrik incinerator di atas gambar teknik" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Render isometrik</b><span>Proyek klien</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-incinerator-blueprint" data-filter="klien" data-work="incinerator-blueprint" data-title="Blueprint" data-desc="Gambar kerja dengan ukuran dan potongan, jadi acuan pembangunan unit." data-group="Proyek klien" data-project="Incinerator" data-type="image" data-src="assets/img/incenerator-kkn/1.webp" data-alt="Blueprint incinerator dengan ukuran dan potongan" data-tags="Proyek klien, blueprint, 3D print, desain konstruksi" aria-label="Buka detail: Blueprint">
+        <img src="assets/img/incenerator-kkn/1.webp" width="704" height="1024" alt="Blueprint incinerator dengan ukuran dan potongan" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Blueprint</b><span>Proyek klien</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-incinerator-prototipe" data-filter="klien" data-work="incinerator-prototipe" data-title="Prototipe 3D print" data-desc="Model fisik hasil cetak 3D untuk memeriksa bentuk dan sambungan." data-group="Proyek klien" data-project="Incinerator" data-type="image" data-src="assets/img/incenerator-kkn/4.webp" data-alt="Prototipe incinerator hasil cetak 3D" data-tags="Proyek klien, blueprint, 3D print, desain konstruksi" aria-label="Buka detail: Prototipe 3D print">
+        <img src="assets/img/incenerator-kkn/4.webp" width="756" height="1344" alt="Prototipe incinerator hasil cetak 3D" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Prototipe 3D print</b><span>Proyek klien</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-incinerator-bangunan" data-filter="klien" data-work="incinerator-bangunan" data-title="Hasil bangunan" data-desc="Unit incinerator yang sudah dibangun di lokasi." data-group="Proyek klien" data-project="Incinerator" data-type="image" data-src="assets/img/incenerator-kkn/5.webp" data-alt="Unit incinerator yang sudah dibangun" data-tags="Proyek klien, blueprint, 3D print, desain konstruksi" aria-label="Buka detail: Hasil bangunan">
+        <img src="assets/img/incenerator-kkn/5.webp" width="1060" height="1120" alt="Unit incinerator yang sudah dibangun" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Hasil bangunan</b><span>Proyek klien</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-kota-neon" data-filter="dunia" data-work="kota-neon" data-title="Kota neon" data-desc="Flythrough kamera menyusuri map kota neon Pixel Odyssey." data-group="Dunia 3D" data-project="Dunia 3D" data-type="video" data-src="assets/vid/pixel-map4.mp4" data-poster="assets/vid/pixel-map4.webp" data-alt="Kota neon — Dunia 3D" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Kota neon (video)">
+        <img src="assets/vid/pixel-map4.webp" width="960" height="540" alt="Kota neon — Dunia 3D" loading="lazy" decoding="async">
+        <span class="badge">Video</span>
+        <span class="workcard__meta"><b>Kota neon</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-kamar-pixel" data-filter="dunia" data-work="kamar-pixel" data-title="Kamar pixel" data-desc="Animasi map kamar Pixel Odyssey dari samping, untuk game pixel art." data-group="Dunia 3D" data-project="Dunia 3D" data-type="video" data-src="assets/vid/map1.mp4" data-poster="assets/vid/map1.webp" data-alt="Kamar pixel — Dunia 3D" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Kamar pixel (video)">
+        <img src="assets/vid/map1.webp" width="960" height="540" alt="Kamar pixel — Dunia 3D" loading="lazy" decoding="async">
+        <span class="badge">Video</span>
+        <span class="workcard__meta"><b>Kamar pixel</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-papan-petunjuk" data-filter="dunia" data-work="papan-petunjuk" data-title="Papan petunjuk" data-desc="Papan petunjuk di hutan pixel, ditemani karakter tanpa wajah." data-group="Dunia 3D" data-project="Dunia 3D" data-type="image" data-src="assets/img/pixel-art-game/1.webp" data-alt="Papan petunjuk di hutan pixel ditemani karakter tanpa wajah" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Papan petunjuk">
+        <img src="assets/img/pixel-art-game/1.webp" width="1280" height="720" alt="Papan petunjuk di hutan pixel ditemani karakter tanpa wajah" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Papan petunjuk</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-peti-harta" data-filter="dunia" data-work="peti-harta" data-title="Peti harta" data-desc="Peti kayu dengan gembok di tengah hutan pixel." data-group="Dunia 3D" data-project="Dunia 3D" data-type="image" data-src="assets/img/pixel-art-game/2.webp" data-alt="Peti harta di tengah hutan pixel" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Peti harta">
+        <img src="assets/img/pixel-art-game/2.webp" width="1280" height="720" alt="Peti harta di tengah hutan pixel" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Peti harta</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-denah-lahan" data-filter="dunia" data-work="denah-lahan" data-title="Denah lahan" data-desc="Lahan, rumah, dan kolam dilihat dari atas." data-group="Dunia 3D" data-project="Dunia 3D" data-type="image" data-src="assets/img/tanah-abi/5.webp" data-alt="Denah lahan dan kolam dilihat dari atas" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Denah lahan">
+        <img src="assets/img/tanah-abi/5.webp" width="1280" height="720" alt="Denah lahan dan kolam dilihat dari atas" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Denah lahan</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-rumah-kolam" data-filter="dunia" data-work="rumah-kolam" data-title="Rumah dan kolam" data-desc="Diorama isometrik rumah dengan kolam dan pepohonan." data-group="Dunia 3D" data-project="Dunia 3D" data-type="image" data-src="assets/img/tanah-abi/6.webp" data-alt="Rumah isometrik dengan kolam dan pepohonan" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Rumah dan kolam">
+        <img src="assets/img/tanah-abi/6.webp" width="1280" height="720" alt="Rumah isometrik dengan kolam dan pepohonan" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Rumah dan kolam</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-jalan-kota" data-filter="dunia" data-work="jalan-kota" data-title="Jalan kota" data-desc="Mobil polisi di jalan kota malam dari SIM A Simulator." data-group="Dunia 3D" data-project="Dunia 3D" data-type="image" data-src="assets/img/sim-uji-sim/gameplay-2.jpg" data-alt="Mobil polisi di jalan kota malam" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Jalan kota">
+        <img src="assets/img/sim-uji-sim/gameplay-2.jpg" width="1600" height="898" alt="Mobil polisi di jalan kota malam" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Jalan kota</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-desa-awal" data-filter="dunia" data-work="desa-awal" data-title="Desa awal" data-desc="Desa low-poly untuk game petualangan Hello World." data-group="Dunia 3D" data-project="Dunia 3D" data-type="image" data-src="assets/img/hello-world-game/desa-rumah.webp" data-alt="Desa low-poly dengan rumah kayu dan pepohonan" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Desa awal">
+        <img src="assets/img/hello-world-game/desa-rumah.webp" width="1600" height="853" alt="Desa low-poly dengan rumah kayu dan pepohonan" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Desa awal</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-sungai-kapal" data-filter="dunia" data-work="sungai-kapal" data-title="Sungai dan kapal" data-desc="Kapal penghubung antar pulau di Hello World." data-group="Dunia 3D" data-project="Dunia 3D" data-type="image" data-src="assets/img/hello-world-game/sungai-kapal-jembatan.webp" data-alt="Kapal kayu di sungai di antara pulau hijau" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Sungai dan kapal">
+        <img src="assets/img/hello-world-game/sungai-kapal-jembatan.webp" width="1600" height="1098" alt="Kapal kayu di sungai di antara pulau hijau" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Sungai dan kapal</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-senja-horor" data-filter="dunia" data-work="senja-horor" data-title="Senja horor" data-desc="SUV melaju saat senja untuk adegan pembuka." data-group="Dunia 3D" data-project="Dunia 3D" data-type="image" data-src="assets/img/horor-game/hororgame-styleresident-evil-intro-kinda-like-walkingdead-car-start.webp" data-alt="SUV melaju di jalan saat senja untuk adegan pembuka game horor" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Senja horor">
+        <img src="assets/img/horor-game/hororgame-styleresident-evil-intro-kinda-like-walkingdead-car-start.webp" width="1280" height="715" alt="SUV melaju di jalan saat senja untuk adegan pembuka game horor" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Senja horor</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-lintasan-permen" data-filter="dunia" data-work="lintasan-permen" data-title="Lintasan permen" data-desc="Kamera belakang truk di lintasan balap permen." data-group="Dunia 3D" data-project="Dunia 3D" data-type="image" data-src="assets/img/candy-car-race/front-cam.webp" data-alt="Kamera belakang truk di lintasan permen" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Lintasan permen">
+        <img src="assets/img/candy-car-race/front-cam.webp" width="1280" height="855" alt="Kamera belakang truk di lintasan permen" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Lintasan permen</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-jembatan-permen" data-filter="dunia" data-work="jembatan-permen" data-title="Jembatan permen" data-desc="Jembatan di atas sungai di lintasan balap permen." data-group="Dunia 3D" data-project="Dunia 3D" data-type="image" data-src="assets/img/candy-car-race/water.webp" data-alt="Jembatan di atas sungai di lintasan permen" data-tags="Dunia 3D, lingkungan, Dunia 3D" aria-label="Buka detail: Jembatan permen">
+        <img src="assets/img/candy-car-race/water.webp" width="1280" height="834" alt="Jembatan di atas sungai di lintasan permen" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Jembatan permen</b><span>Dunia 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-robot-tv" data-filter="karakter" data-work="robot-tv" data-title="Robot TV" data-desc="Karakter rig dengan 137 animasi, layar wajah pixel, dan badan metal." data-group="Karakter &amp; kendaraan" data-project="Karakter &amp; kendaraan" data-type="image" data-src="assets/img/robot-tv-3d/1.webp" data-alt="Robot TV berwarna perak dengan layar wajah pixel dan sepatu kets biru" data-tags="Karakter &amp; kendaraan, Karakter &amp; kendaraan, Blender" aria-label="Buka detail: Robot TV">
+        <img src="assets/img/robot-tv-3d/1.webp" width="1280" height="720" alt="Robot TV berwarna perak dengan layar wajah pixel dan sepatu kets biru" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Robot TV</b><span>Karakter &amp; kendaraan</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-jeep-lowpoly" data-filter="karakter" data-work="jeep-lowpoly" data-title="Jeep low-poly" data-desc="Body biru, kaca gelap, dan roda terpisah untuk kebutuhan game." data-group="Karakter &amp; kendaraan" data-project="Karakter &amp; kendaraan" data-type="image" data-src="assets/img/jeep-lowpoly/1.webp" data-alt="Mobil jeep biru low-poly dilihat dari sudut tiga per empat" data-tags="Karakter &amp; kendaraan, Karakter &amp; kendaraan, Blender" aria-label="Buka detail: Jeep low-poly">
+        <img src="assets/img/jeep-lowpoly/1.webp" width="1280" height="720" alt="Mobil jeep biru low-poly dilihat dari sudut tiga per empat" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Jeep low-poly</b><span>Karakter &amp; kendaraan</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-mobil-piksel" data-filter="karakter" data-work="mobil-piksel" data-title="Mobil piksel" data-desc="Truk warna-warni di jalan kota neon Pixel Odyssey." data-group="Karakter &amp; kendaraan" data-project="Karakter &amp; kendaraan" data-type="image" data-src="assets/img/pixel-mobil/1.webp" data-alt="Truk piksel warna-warni di jalan kota neon Pixel Odyssey" data-tags="Karakter &amp; kendaraan, Karakter &amp; kendaraan, Blender" aria-label="Buka detail: Mobil piksel">
+        <img src="assets/img/pixel-mobil/1.webp" width="1280" height="720" alt="Truk piksel warna-warni di jalan kota neon Pixel Odyssey" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Mobil piksel</b><span>Karakter &amp; kendaraan</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-karakter-bocah" data-filter="karakter" data-work="karakter-bocah" data-title="Karakter bocah" data-desc="Model low-poly dengan rig, dirender terpisah dari versi tanah liat." data-group="Karakter &amp; kendaraan" data-project="Karakter &amp; kendaraan" data-type="image" data-src="assets/img/karakter-bocah/1.webp" data-alt="Karakter bocah low-poly dengan kaus biru dan celana oranye" data-tags="Karakter &amp; kendaraan, Karakter &amp; kendaraan, Blender" aria-label="Buka detail: Karakter bocah">
+        <img src="assets/img/karakter-bocah/1.webp" width="1000" height="1000" alt="Karakter bocah low-poly dengan kaus biru dan celana oranye" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Karakter bocah</b><span>Karakter &amp; kendaraan</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-render-normal" data-filter="render" data-work="render-normal" data-title="Render normal" data-desc="Kamar dengan pesawat kertas, dirender dengan material biasa." data-group="Gaya render" data-project="Studi render" data-type="image" data-src="assets/img/paper-plane-game/normal-huge-pics.webp" data-alt="Kamar tidur hangat dengan pesawat kertas di atas meja, render normal" data-tags="Gaya render, material, cahaya, suasana" aria-label="Buka detail: Render normal">
+        <img src="assets/img/paper-plane-game/normal-huge-pics.webp" width="1280" height="720" alt="Kamar tidur hangat dengan pesawat kertas di atas meja, render normal" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Render normal</b><span>Gaya render</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-kapal-laut" data-filter="render" data-work="kapal-laut" data-title="Kapal di laut" data-desc="Studi gaya komik: kapal layar, ombak, dan awan tebal." data-group="Gaya render" data-project="Studi render" data-type="image" data-src="assets/img/kapal-tintin/1.webp" data-alt="Kapal layar di laut bergelombang dengan awan tebal bergaya komik" data-tags="Gaya render, material, cahaya, suasana" aria-label="Buka detail: Kapal di laut">
+        <img src="assets/img/kapal-tintin/1.webp" width="1280" height="720" alt="Kapal layar di laut bergelombang dengan awan tebal bergaya komik" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Kapal di laut</b><span>Gaya render</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-terrain-gurun" data-filter="render" data-work="terrain-gurun" data-title="Terrain sculpt" data-desc="Mesa dan bukit batu, dirender seperti diorama." data-group="Gaya render" data-project="Studi render" data-type="image" data-src="assets/img/gurun-3d/1.webp" data-alt="Diorama gurun oranye dengan mesa dan bukit batu" data-tags="Gaya render, material, cahaya, suasana" aria-label="Buka detail: Terrain sculpt">
+        <img src="assets/img/gurun-3d/1.webp" width="1280" height="720" alt="Diorama gurun oranye dengan mesa dan bukit batu" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Terrain sculpt</b><span>Gaya render</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-gereja-bukit" data-filter="render" data-work="gereja-bukit" data-title="Gereja di bukit" data-desc="Bukit low-poly dengan gereja bercahaya di malam hari." data-group="Gaya render" data-project="Studi render" data-type="image" data-src="assets/img/caterdal-art-style/8ebd353c3217e7010ae147c19051f783.webp" data-alt="Gereja kecil di atas bukit hijau saat malam dengan jalan setapak berkelok" data-tags="Gaya render, material, cahaya, suasana" aria-label="Buka detail: Gereja di bukit">
+        <img src="assets/img/caterdal-art-style/8ebd353c3217e7010ae147c19051f783.webp" width="1280" height="720" alt="Gereja kecil di atas bukit hijau saat malam dengan jalan setapak berkelok" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Gereja di bukit</b><span>Gaya render</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-meja-kerja" data-filter="render" data-work="meja-kerja" data-title="Meja kerja low-poly" data-desc="Detail meja kerja low-poly dari tugas animasi." data-group="Gaya render" data-project="Studi render" data-type="image" data-src="assets/img/lowpoly-studi/1.webp" data-alt="Meja kerja low-poly dengan monitor dan lampu" data-tags="Gaya render, material, cahaya, suasana" aria-label="Buka detail: Meja kerja low-poly">
+        <img src="assets/img/lowpoly-studi/1.webp" width="1280" height="720" alt="Meja kerja low-poly dengan monitor dan lampu" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Meja kerja low-poly</b><span>Gaya render</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-kemeja-hitam" data-filter="fashion" data-work="kemeja-hitam" data-title="Kemeja hitam" data-desc="Kemeja lengan panjang hitam dengan bordir bunga merah di dada." data-group="Fashion &amp; pola" data-project="CLO3D" data-type="image" data-src="assets/img/fashion-clo/1.webp" data-alt="Kemeja lengan panjang hitam dengan bordir bunga merah di dada" data-tags="Fashion, CLO3D, pola, bahan" aria-label="Buka detail: Kemeja hitam">
+        <img src="assets/img/fashion-clo/1.webp" width="665" height="444" alt="Kemeja lengan panjang hitam dengan bordir bunga merah di dada" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Kemeja hitam</b><span>Fashion &amp; pola</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-setelan-abu" data-filter="fashion" data-work="setelan-abu" data-title="Setelan abu-abu" data-desc="Kemeja lengan pendek dan celana abu-abu dengan garis putih." data-group="Fashion &amp; pola" data-project="CLO3D" data-type="image" data-src="assets/img/fashion-clo/2.webp" data-alt="Setelan kemeja lengan pendek dan celana abu-abu dengan garis putih di ruangan" data-tags="Fashion, CLO3D, pola, bahan" aria-label="Buka detail: Setelan abu-abu">
+        <img src="assets/img/fashion-clo/2.webp" width="1280" height="1280" alt="Setelan kemeja lengan pendek dan celana abu-abu dengan garis putih di ruangan" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Setelan abu-abu</b><span>Fashion &amp; pola</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-setelan-abu-polos" data-filter="fashion" data-work="setelan-abu-polos" data-title="Setelan abu-abu — latar polos" data-desc="Potongan dan pola yang sama tanpa latar ruangan." data-group="Fashion &amp; pola" data-project="CLO3D" data-type="image" data-src="assets/img/fashion-clo/3.webp" data-alt="Setelan abu-abu yang sama di latar polos" data-tags="Fashion, CLO3D, pola, bahan" aria-label="Buka detail: Setelan abu-abu — latar polos">
+        <img src="assets/img/fashion-clo/3.webp" width="1280" height="1280" alt="Setelan abu-abu yang sama di latar polos" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Setelan abu-abu — latar polos</b><span>Fashion &amp; pola</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-buku-merah" data-filter="aset" data-work="buku-merah" data-title="Buku merah" data-desc="Aset buku untuk kelas game pesawat kertas." data-group="Ruang Kelas" data-project="Ruang Kelas" data-type="image" data-src="assets/img/aset-kelas/3.webp" data-alt="Buku merah" data-tags="Aset game, Ruang Kelas, Blender" aria-label="Buka detail: Buku merah">
+        <img src="assets/img/aset-kelas/3.webp" width="1280" height="720" alt="Buku merah" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Buku merah</b><span>Ruang Kelas</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-meja-siswa" data-filter="aset" data-work="meja-siswa" data-title="Meja siswa" data-desc="Meja kayu dengan rangka besi untuk kelas." data-group="Ruang Kelas" data-project="Ruang Kelas" data-type="image" data-src="assets/img/aset-kelas/6.webp" data-alt="Meja siswa kayu dengan kaki besi" data-tags="Aset game, Ruang Kelas, Blender" aria-label="Buka detail: Meja siswa">
+        <img src="assets/img/aset-kelas/6.webp" width="1280" height="720" alt="Meja siswa kayu dengan kaki besi" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Meja siswa</b><span>Ruang Kelas</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-kursi-siswa" data-filter="aset" data-work="kursi-siswa" data-title="Kursi" data-desc="Kursi kayu dengan rangka besi." data-group="Ruang Kelas" data-project="Ruang Kelas" data-type="image" data-src="assets/img/aset-kelas/7.webp" data-alt="Kursi siswa dengan rangka besi" data-tags="Aset game, Ruang Kelas, Blender" aria-label="Buka detail: Kursi">
+        <img src="assets/img/aset-kelas/7.webp" width="1280" height="720" alt="Kursi siswa dengan rangka besi" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Kursi</b><span>Ruang Kelas</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-papan-tulis" data-filter="aset" data-work="papan-tulis" data-title="Papan tulis" data-desc="Papan putih dengan rangka hitam." data-group="Ruang Kelas" data-project="Ruang Kelas" data-type="image" data-src="assets/img/aset-kelas/8.webp" data-alt="Papan tulis putih dengan rangka hitam" data-tags="Aset game, Ruang Kelas, Blender" aria-label="Buka detail: Papan tulis">
+        <img src="assets/img/aset-kelas/8.webp" width="1280" height="720" alt="Papan tulis putih dengan rangka hitam" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Papan tulis</b><span>Ruang Kelas</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-meja-guru" data-filter="aset" data-work="meja-guru" data-title="Meja guru" data-desc="Meja kayu dengan rangka besi." data-group="Ruang Kelas" data-project="Ruang Kelas" data-type="image" data-src="assets/img/aset-kelas/9.webp" data-alt="Meja guru kayu dengan kaki besi" data-tags="Aset game, Ruang Kelas, Blender" aria-label="Buka detail: Meja guru">
+        <img src="assets/img/aset-kelas/9.webp" width="1280" height="720" alt="Meja guru kayu dengan kaki besi" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Meja guru</b><span>Ruang Kelas</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-lemari-kelas" data-filter="aset" data-work="lemari-kelas" data-title="Lemari" data-desc="Lemari kayu dengan rak dan sekat." data-group="Ruang Kelas" data-project="Ruang Kelas" data-type="image" data-src="assets/img/aset-kelas/10.webp" data-alt="Lemari kayu dengan rak dan sekat" data-tags="Aset game, Ruang Kelas, Blender" aria-label="Buka detail: Lemari">
+        <img src="assets/img/aset-kelas/10.webp" width="1280" height="720" alt="Lemari kayu dengan rak dan sekat" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Lemari</b><span>Ruang Kelas</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-arena-clash" data-filter="aset" data-work="arena-clash" data-title="Arena" data-desc="Papan kotak-kotak dengan menara, sungai, dan jembatan." data-group="Clash Arena" data-project="Clash Arena" data-type="image" data-src="assets/img/clash-aset/1.webp" data-alt="Arena papan kotak-kotak dengan dua menara, sungai, dan jembatan" data-tags="Aset game, Clash Arena, Blender" aria-label="Buka detail: Arena">
+        <img src="assets/img/clash-aset/1.webp" width="1280" height="720" alt="Arena papan kotak-kotak dengan dua menara, sungai, dan jembatan" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Arena</b><span>Clash Arena</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-menara-biru" data-filter="aset" data-work="menara-biru" data-title="Menara biru" data-desc="Menara biru dengan atap bergaris." data-group="Clash Arena" data-project="Clash Arena" data-type="image" data-src="assets/img/clash-aset/3.webp" data-alt="Menara biru dengan atap bergaris dan kipas di bawahnya" data-tags="Aset game, Clash Arena, Blender" aria-label="Buka detail: Menara biru">
+        <img src="assets/img/clash-aset/3.webp" width="1280" height="720" alt="Menara biru dengan atap bergaris dan kipas di bawahnya" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Menara biru</b><span>Clash Arena</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-menara-merah" data-filter="aset" data-work="menara-merah" data-title="Menara merah" data-desc="Menara merah dengan atap bergaris." data-group="Clash Arena" data-project="Clash Arena" data-type="image" data-src="assets/img/clash-aset/4.webp" data-alt="Menara merah dengan atap bergaris dan kipas di bawahnya" data-tags="Aset game, Clash Arena, Blender" aria-label="Buka detail: Menara merah">
+        <img src="assets/img/clash-aset/4.webp" width="1280" height="720" alt="Menara merah dengan atap bergaris dan kipas di bawahnya" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Menara merah</b><span>Clash Arena</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-batu-clash" data-filter="aset" data-work="batu-clash" data-title="Batu" data-desc="Batu abu-abu untuk dekorasi arena." data-group="Clash Arena" data-project="Clash Arena" data-type="image" data-src="assets/img/clash-aset/6.webp" data-alt="Batu abu-abu untuk dekorasi arena" data-tags="Aset game, Clash Arena, Blender" aria-label="Buka detail: Batu">
+        <img src="assets/img/clash-aset/6.webp" width="1280" height="720" alt="Batu abu-abu untuk dekorasi arena" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Batu</b><span>Clash Arena</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-air-clash" data-filter="aset" data-work="air-clash" data-title="Air" data-desc="Animasi permukaan air untuk arena Clash." data-group="Clash Arena" data-project="Clash Arena" data-type="video" data-src="assets/vid/clash-water.mp4" data-poster="assets/vid/clash-water.webp" data-alt="Air — Clash Arena" data-tags="Aset game, Clash Arena, Blender" aria-label="Buka detail: Air (video)">
+        <img src="assets/vid/clash-water.webp" width="960" height="540" alt="Air — Clash Arena" loading="lazy" decoding="async">
+        <span class="badge">Video</span>
+        <span class="workcard__meta"><b>Air</b><span>Clash Arena</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-basis-menara" data-filter="aset" data-work="basis-menara" data-title="Basis menara" data-desc="Basis menara batu dengan bendera biru." data-group="Clash Arena" data-project="Clash Arena" data-type="image" data-src="assets/img/clash-aset/8.webp" data-alt="Basis menara batu dengan bendera biru" data-tags="Aset game, Clash Arena, Blender" aria-label="Buka detail: Basis menara">
+        <img src="assets/img/clash-aset/8.webp" width="1280" height="720" alt="Basis menara batu dengan bendera biru" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Basis menara</b><span>Clash Arena</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-jembatan-clash" data-filter="aset" data-work="jembatan-clash" data-title="Jembatan" data-desc="Jembatan papan keemasan." data-group="Clash Arena" data-project="Clash Arena" data-type="image" data-src="assets/img/clash-aset/9.webp" data-alt="Jembatan papan keemasan" data-tags="Aset game, Clash Arena, Blender" aria-label="Buka detail: Jembatan">
+        <img src="assets/img/clash-aset/9.webp" width="1280" height="720" alt="Jembatan papan keemasan" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Jembatan</b><span>Clash Arena</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-pohon-pixel" data-filter="aset" data-work="pohon-pixel" data-title="Pohon" data-desc="Pohon rendah untuk map Pixel Odyssey." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/1.webp" data-alt="Pohon rendah berdaun hijau untuk map Pixel Odyssey" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: Pohon">
+        <img src="assets/img/pixel-aset/1.webp" width="1280" height="720" alt="Pohon rendah berdaun hijau untuk map Pixel Odyssey" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Pohon</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-sticky-note" data-filter="aset" data-work="sticky-note" data-title="Sticky note" data-desc="Catatan kuning dengan sudut terlipat." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/2.webp" data-alt="Sticky note kuning dengan sudut terlipat" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: Sticky note">
+        <img src="assets/img/pixel-aset/2.webp" width="1280" height="720" alt="Sticky note kuning dengan sudut terlipat" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Sticky note</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-pensil" data-filter="aset" data-work="pensil" data-title="Pensil" data-desc="Pensil biru dengan ujung runcing." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/3.webp" data-alt="Pensil biru dengan ujung runcing" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: Pensil">
+        <img src="assets/img/pixel-aset/3.webp" width="1280" height="720" alt="Pensil biru dengan ujung runcing" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Pensil</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-tanaman" data-filter="aset" data-work="tanaman" data-title="Tanaman" data-desc="Tanaman hijau berbintik untuk dekorasi map." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/4.webp" data-alt="Tanaman hijau berbintik untuk dekorasi map" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: Tanaman">
+        <img src="assets/img/pixel-aset/4.webp" width="1280" height="720" alt="Tanaman hijau berbintik untuk dekorasi map" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Tanaman</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-penghapus" data-filter="aset" data-work="penghapus" data-title="Penghapus" data-desc="Penghapus merah berbentuk balok." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/6.webp" data-alt="Penghapus merah berbentuk balok" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: Penghapus">
+        <img src="assets/img/pixel-aset/6.webp" width="1280" height="720" alt="Penghapus merah berbentuk balok" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Penghapus</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-pisang" data-filter="aset" data-work="pisang" data-title="Pisang" data-desc="Pisang kuning melengkung untuk koleksi map." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/7.webp" data-alt="Pisang kuning melengkung" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: Pisang">
+        <img src="assets/img/pixel-aset/7.webp" width="1280" height="720" alt="Pisang kuning melengkung" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Pisang</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-gelas" data-filter="aset" data-work="gelas" data-title="Gelas" data-desc="Gelas tabung untuk properti meja." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/8.webp" data-alt="Gelas bening berbentuk tabung" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: Gelas">
+        <img src="assets/img/pixel-aset/8.webp" width="1280" height="720" alt="Gelas bening berbentuk tabung" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Gelas</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-spidol" data-filter="aset" data-work="spidol" data-title="Spidol" data-desc="Spidol hijau dengan tutup merah." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/9.webp" data-alt="Spidol hijau dengan tutup merah" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: Spidol">
+        <img src="assets/img/pixel-aset/9.webp" width="1280" height="720" alt="Spidol hijau dengan tutup merah" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Spidol</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-bulan" data-filter="aset" data-work="bulan" data-title="Bulan" data-desc="Bulan abu-abu dengan kawah untuk map luar angkasa." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/10.webp" data-alt="Bulan abu-abu dengan kawah" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: Bulan">
+        <img src="assets/img/pixel-aset/10.webp" width="1280" height="720" alt="Bulan abu-abu dengan kawah" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Bulan</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-ufo" data-filter="aset" data-work="ufo" data-title="UFO" data-desc="Piring terbang biru dengan kubah hijau." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/12.webp" data-alt="UFO biru dengan kubah hijau" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: UFO">
+        <img src="assets/img/pixel-aset/12.webp" width="1280" height="720" alt="UFO biru dengan kubah hijau" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>UFO</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-bumi" data-filter="aset" data-work="bumi" data-title="Bumi" data-desc="Planet biru dan hijau untuk map luar angkasa." data-group="Pixel Odyssey" data-project="Pixel Odyssey" data-type="image" data-src="assets/img/pixel-aset/13.webp" data-alt="Planet Bumi biru dan hijau" data-tags="Aset game, Pixel Odyssey, Blender" aria-label="Buka detail: Bumi">
+        <img src="assets/img/pixel-aset/13.webp" width="1280" height="720" alt="Planet Bumi biru dan hijau" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Bumi</b><span>Pixel Odyssey</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-gerbang-kampus" data-filter="arsitektur" data-work="gerbang-kampus" data-title="Gerbang kampus" data-desc="Gerbang beratap tumpang dengan langit senja dan dua mobil off-road." data-group="Arsitektur" data-project="Arsitektur" data-type="image" data-src="assets/img/umm-recreate-3d/3.webp" data-alt="Gerbang kampus dengan dua mobil off-road di jalan depannya" data-tags="Arsitektur, Blender, render, studi bangunan" aria-label="Buka detail: Gerbang kampus">
+        <img src="assets/img/umm-recreate-3d/3.webp" width="1280" height="720" alt="Gerbang kampus dengan dua mobil off-road di jalan depannya" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Gerbang kampus</b><span>Arsitektur</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-ruko-foto" data-filter="arsitektur" data-work="ruko-foto" data-title="Ruko" data-desc="Deretan ruko dua lantai dengan panel merah, kuning, dan biru." data-group="Arsitektur" data-project="Arsitektur" data-type="image" data-src="assets/img/skema-ruko-pertokoan/reff-ruko.webp" data-alt="Deretan ruko dua lantai dengan panel merah, kuning, dan biru" data-tags="Arsitektur, Blender, render, studi bangunan" aria-label="Buka detail: Ruko">
+        <img src="assets/img/skema-ruko-pertokoan/reff-ruko.webp" width="900" height="497" alt="Deretan ruko dua lantai dengan panel merah, kuning, dan biru" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Ruko</b><span>Arsitektur</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-ruko-3d" data-filter="arsitektur" data-work="ruko-3d" data-title="Ruko — model 3D" data-desc="Panel warna dan jendela dibangun ulang mengikuti foto." data-group="Arsitektur" data-project="Arsitektur" data-type="image" data-src="assets/img/skema-ruko-pertokoan/1.webp" data-alt="Render 3D deretan ruko dua lantai dengan panel warna yang sama" data-tags="Arsitektur, Blender, render, studi bangunan" aria-label="Buka detail: Ruko — model 3D">
+        <img src="assets/img/skema-ruko-pertokoan/1.webp" width="1280" height="720" alt="Render 3D deretan ruko dua lantai dengan panel warna yang sama" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Ruko — model 3D</b><span>Arsitektur</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-meja-kursi-kaca" data-filter="catur" data-work="meja-kursi-kaca" data-title="Meja dan kursi kaca" data-desc="Meja toska diapit kursi kaca merah dan biru." data-group="Catur 3D" data-project="Catur 3D" data-type="image" data-src="assets/img/chess-game-3d-openworld/catur3sorotmeja.webp" data-alt="Meja catur toska diapit dua kursi kaca merah dan biru" data-tags="Catur 3D, kaca, material, pencahayaan" aria-label="Buka detail: Meja dan kursi kaca">
+        <img src="assets/img/chess-game-3d-openworld/catur3sorotmeja.webp" width="1280" height="720" alt="Meja catur toska diapit dua kursi kaca merah dan biru" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Meja dan kursi kaca</b><span>Catur 3D</span></span>
+      </button>
+      <button type="button" class="workcard" id="w-bidak-kaca" data-filter="catur" data-work="bidak-kaca" data-title="Bidak kaca" data-desc="Bidak kaca bening dari sudut rendah." data-group="Catur 3D" data-project="Catur 3D" data-type="image" data-src="assets/img/chess-game-3d-openworld/catur3papanbawah.webp" data-alt="Bidak catur kaca bening dilihat dari dekat di papan cokelat" data-tags="Catur 3D, kaca, material, pencahayaan" aria-label="Buka detail: Bidak kaca">
+        <img src="assets/img/chess-game-3d-openworld/catur3papanbawah.webp" width="1280" height="720" alt="Bidak catur kaca bening dilihat dari dekat di papan cokelat" loading="lazy" decoding="async">
+        
+        <span class="workcard__meta"><b>Bidak kaca</b><span>Catur 3D</span></span>
+      </button>
+      </div>
+      <p class="archive-empty" hidden>Belum ada karya di kategori ini.</p>
+
+      <div class="archive-cta">
+        <div>
+          <h2>Ada proyek 3D lain?</h2>
+          <p>Ceritakan kebutuhan 3D-mu langsung ke WhatsApp atau Instagram. Saya balas dari sana.</p>
+        </div>
+        <a class="btn" href="index.html#kontak">Hubungi saya</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <strong>Abubakar Hadun — 3D Generalist, Malang</strong>
+    <nav aria-label="Tautan lainnya">
+      <a href="index.html">Beranda</a>
+      <a href="gamedev.html">Game Dev</a>
+      <a href="code.html">Code</a>
+      <a href="https://instagram.com/abubakarhdn" rel="noopener">Instagram</a>
+      <a href="https://wa.me/6283853462238" rel="noopener">WhatsApp</a>
+      <a href="https://github.com/abubakarhadun" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
+<dialog id="work-modal" class="work-modal" aria-labelledby="wm-title">
+  <div class="wm__bar">
+    <span class="wm__group" data-wm-group></span>
+    <button type="button" class="wm__close" aria-label="Tutup detail karya">Tutup</button>
+  </div>
+  <div class="wm__media" data-wm-media></div>
+  <div class="wm__body">
+    <h2 id="wm-title"></h2>
+    <p class="wm__desc" id="wm-desc"></p>
+    <div class="wm__foot">
+      <ul class="tags" id="wm-tags"></ul>
+      <div class="wm__nav">
+        <button type="button" data-wm-prev aria-label="Karya sebelumnya">&#8592;</button>
+        <button type="button" data-wm-next aria-label="Karya berikutnya">&#8594;</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+</body>
+</html>
